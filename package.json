@@ -1,7 +1,6 @@
 {
   "name": "@atawoo/theme",
   "version": "0.0.1",
-  "private": true,
   "description": "The shared look of the atawoo sites, for Nuxt UI 4 and Tailwind 4.",
   "license": "0BSD AND OFL-1.1",
   "repository": {
