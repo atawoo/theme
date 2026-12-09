@@ -1,0 +1,129 @@
+@import "./fonts.css";
+
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --font-serif: "Newsreader", Georgia, serif;
+
+  --text-display: 1.75rem;
+  --text-display--line-height: 2.125rem;
+  --text-display--font-weight: 700;
+  --text-display--letter-spacing: -0.01em;
+  --text-title: 1.25rem;
+  --text-title--line-height: 1.625rem;
+  --text-title--font-weight: 600;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.375rem;
+  --text-label: 0.8125rem;
+  --text-label--line-height: 1.125rem;
+  --text-label--font-weight: 600;
+  --text-small: 0.8125rem;
+  --text-small--line-height: 1.125rem;
+  --text-meta: 0.75rem;
+  --text-meta--line-height: 1rem;
+  --text-journal: 1.125rem;
+  --text-journal--line-height: 1.75rem;
+
+  --color-sunken: var(--app-sunken);
+  --color-focus: var(--app-focus);
+  --color-accent-soft: var(--app-accent-soft);
+
+  --color-sienna-50: #fbf1eb;
+  --color-sienna-100: #f0dccf;
+  --color-sienna-200: #ecc3aa;
+  --color-sienna-300: #e6a481;
+  --color-sienna-400: #e0875f;
+  --color-sienna-500: #c8643a;
+  --color-sienna-600: #b5512a;
+  --color-sienna-700: #a2421c;
+  --color-sienna-800: #7e3416;
+  --color-sienna-900: #5a2611;
+  --color-sienna-950: #3a2419;
+
+  --color-paper-50: #fbf9f4;
+  --color-paper-100: #f4f1ea;
+  --color-paper-200: #e9e4d9;
+  --color-paper-300: #d6d0c3;
+  --color-paper-400: #a39d93;
+  --color-paper-500: #8a8377;
+  --color-paper-600: #736d64;
+  --color-paper-700: #5c5750;
+  --color-paper-800: #2e2c29;
+  --color-paper-900: #201f1d;
+  --color-paper-950: #171615;
+
+  --shadow-2xs: 0 0 #0000;
+  --shadow-xs: 0 0 #0000;
+  --shadow-sm: 0 0 #0000;
+  --shadow-md: 0 0 #0000;
+  --shadow-lg: 0 0 #0000;
+  --shadow-xl: 0 0 #0000;
+  --shadow-2xl: 0 0 #0000;
+}
+
+:root,
+.light {
+  --ui-radius: 0.125rem;
+  --ui-bg: #f4f1ea;
+  --ui-bg-muted: #fbf9f4;
+  --ui-bg-elevated: #fbf9f4;
+  --ui-bg-accented: #e9e4d9;
+  --ui-bg-inverted: #1f1d1a;
+  --ui-text: #1f1d1a;
+  --ui-text-highlighted: #1f1d1a;
+  --ui-text-muted: #5c5750;
+  --ui-text-dimmed: #5c5750;
+  --ui-text-toned: #5c5750;
+  --ui-text-inverted: #fbf9f4;
+  --ui-border: #d6d0c3;
+  --ui-border-muted: #d6d0c3;
+  --ui-border-accented: #8a8377;
+  --ui-border-inverted: #1f1d1a;
+  --ui-primary: #a2421c;
+  --ui-info: #1f5f8b;
+  --ui-warning: #8a5a00;
+  --ui-error: #9b1c2e;
+  --app-sunken: #e9e4d9;
+  --app-focus: #0f5b66;
+  --app-accent-soft: #f0dccf;
+}
+
+.dark {
+  --ui-bg: #171615;
+  --ui-bg-muted: #201f1d;
+  --ui-bg-elevated: #201f1d;
+  --ui-bg-accented: #2e2c29;
+  --ui-bg-inverted: #ece8e0;
+  --ui-text: #ece8e0;
+  --ui-text-highlighted: #ece8e0;
+  --ui-text-muted: #a39d93;
+  --ui-text-dimmed: #a39d93;
+  --ui-text-toned: #a39d93;
+  --ui-text-inverted: #1a0f0a;
+  --ui-border: #2e2c29;
+  --ui-border-muted: #2e2c29;
+  --ui-border-accented: #736d64;
+  --ui-border-inverted: #ece8e0;
+  --ui-primary: #e0875f;
+  --ui-info: #7fb6e0;
+  --ui-warning: #e0b45c;
+  --ui-error: #f08a96;
+  --app-sunken: #0f0e0d;
+  --app-focus: #6cc3cf;
+  --app-accent-soft: #3a2419;
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex], [role="switch"], [role="checkbox"], [role="radio"], [role="tab"], [role="menuitem"], [role="option"]):focus-visible {
+  outline: 2px solid var(--app-focus) !important;
+  outline-offset: 2px !important;
+  --tw-ring-color: var(--ui-border-accented) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
