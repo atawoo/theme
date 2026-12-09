@@ -15,16 +15,30 @@
     "./ui": {
       "types": "./ui.d.ts",
       "default": "./ui.js"
-    }
+    },
+    "./components/*": "./components/*"
   },
   "files": [
     "theme.css",
     "fonts.css",
     "fonts/",
     "ui.js",
-    "ui.d.ts"
+    "ui.d.ts",
+    "components/"
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "peerDependencies": {
+    "@nuxt/ui": "^4.13.1",
+    "vue": "^3.5.0"
+  },
+  "peerDependenciesMeta": {
+    "@nuxt/ui": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
   }
 }

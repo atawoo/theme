@@ -1,4 +1,5 @@
 @import "./fonts.css";
+@source "./components";
 
 @theme {
   --font-sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
