@@ -16,7 +16,8 @@
       "types": "./ui.d.ts",
       "default": "./ui.js"
     },
-    "./components/*": "./components/*"
+    "./components/*": "./components/*",
+    "./icons/*": "./icons/*"
   },
   "files": [
     "theme.css",
@@ -24,7 +25,8 @@
     "fonts/",
     "ui.js",
     "ui.d.ts",
-    "components/"
+    "components/",
+    "icons/"
   ],
   "publishConfig": {
     "access": "public"

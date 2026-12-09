@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { DropdownMenuItem } from '@nuxt/ui';
-import ULink from '@nuxt/ui/components/Link.vue';
 import AccountMenu, { type Account } from './AccountMenu.vue';
+import SiteSwitcher from './SiteSwitcher.vue';
 
 withDefaults(
   defineProps<{
@@ -19,9 +19,7 @@ const emit = defineEmits<{ login: []; logout: [] }>();
   <header class="border-b border-default">
     <div class="mx-auto flex max-w-[1200px] items-center gap-5 px-4 py-3 sm:px-6">
       <slot name="brand">
-        <ULink :to="home" raw class="text-xl/8 tracking-[-0.01em] text-highlighted">
-          <span class="font-bold">awoo</span><span class="text-muted">.{{ site }}</span>
-        </ULink>
+        <SiteSwitcher :site="site" :home="home" />
       </slot>
       <nav v-if="$slots.nav" class="flex min-w-0 items-center gap-4 text-label">
         <slot name="nav" />
