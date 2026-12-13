@@ -1,18 +1,19 @@
 <script setup lang="ts">
 import type { DropdownMenuItem } from '@nuxt/ui';
-import AccountMenu, { type Account } from './AccountMenu.vue';
+import AccountMenu from './AccountMenu.vue';
 import SiteSwitcher from './SiteSwitcher.vue';
 
+/** The header of every atawoo site. The account corner looks after itself (see session.ts). */
 withDefaults(
   defineProps<{
     site: string;
     home?: string;
-    account?: Account | null;
+    /** The site's own entries in the account menu, above Log out. */
     items?: DropdownMenuItem[];
   }>(),
-  { home: '/', account: null, items: () => [] },
+  { home: '/', items: () => [] },
 );
-const emit = defineEmits<{ login: []; logout: [] }>();
+const emit = defineEmits<{ logout: [] }>();
 </script>
 
 <template>
@@ -29,7 +30,7 @@ const emit = defineEmits<{ login: []; logout: [] }>();
         <slot name="actions" />
       </div>
       <slot name="account">
-        <AccountMenu :account="account" :items="items" @login="emit('login')" @logout="emit('logout')" />
+        <AccountMenu :items="items" @logout="emit('logout')" />
       </slot>
     </div>
   </header>
